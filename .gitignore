@@ -1,0 +1,19 @@
+# Data (too large for Git; rebuild with the download steps in the README)
+data/
+*.csv
+*.zip
+*.parquet
+
+# Python virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark / Hive local artefacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# macOS
+.DS_Store
