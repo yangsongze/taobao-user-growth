@@ -17,3 +17,17 @@ derby.log
 
 # macOS
 .DS_Store
+# Saved models (rebuilt by the notebooks in notebook/07_model)
+models/
+
+# Python bytecode
+__pycache__/
+
+# Daily monitoring reports (rebuilt by `python -m userbehavior monitor`)
+reports/
+
+# Package build metadata
+*.egg-info/
+
+# Old notebooks and modules kept locally, not part of the project
+_to_delete/

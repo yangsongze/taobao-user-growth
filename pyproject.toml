@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "userbehavior"
+version = "1.0.0"
+description = "Taobao UserBehavior: Hive-SQL warehouse, purchase-propensity model, daily scoring and monitoring"
+requires-python = ">=3.11"
+dependencies = ["pyspark>=4.0", "pyarrow", "pandas", "numpy", "scipy", "scikit-learn", "lightgbm", "joblib"]
+
+[project.scripts]
+userbehavior = "userbehavior.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
